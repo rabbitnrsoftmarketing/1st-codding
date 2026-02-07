@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+body{
+    font-family: Arial;
+    font-size:14px;
+    line-height:18px;
+    color:#333;
+	
+}
+.clear::after{
+    content:"";
+    display:block;
+    clear:both;
+}
+.templete{
+    width:960px;
+    background:#ddd;
+    margin:0 auto;
+}
+.headersection{
+    background:#B8860B;
+	color: #fff;
+    padding:30px;
+	height:85px;
+}
+.logo{
+	width:430px;
+	float:left;
+	}
+.logo img{
+	width:90px;
+	}
+.logo img h2{}   
+.logo img h2 p{} 
+.social{
+	    width:253px;
+       float:right;
+	   padding-top:20px;
+	   }
+.social img{
+	width:60px;
+}  
+.navsection{
+    background:#F0B54D;
+}
+.navsection ul{
+    list-style:none;
+}
+.navsection ul li{
+    float:left;
+}
+.navsection ul li a{
+    background:#dcdccc;
+    color:#444;
+    display:block;
+    font-size:20px;
+    font-weight:bold;
+    margin:5px;
+    padding:5px 30px;
+    text-decoration:none;
+}
+.navsection ul li a:hover{
+    background:#2F2D2E;
+    color:#fff;
+}
+.contentsection{
+    background-color: #eaf4ff;
+}
+.maincontent{
+    background-color: #fff6e5;
+    float:left;
+    margin:15px 15px 15px 0;
+    padding:10px;
+    width:560px;
+}
+.samepost h2{
+    border-bottom:2px solid #555;
+    font-size:24px;
+    margin-bottom:10px;
+    padding:10px;
+}
+.samepost img{
+    background:#fff;
+    border:1px solid #9b999a;
+    float:left;
+    margin-right:10px;
+    padding:5px;
+    width:400px;
+}
+.samepost h2{
+    background:#FFF4DD;            
+    border-left:5px solid #B8860B; 
+    font-size:24px;
+    margin-bottom:15px;
+    padding:10px 15px;
+    color:#B8860B;
+}
+.readmore{
+    float:right;
+    margin-top:10px;
+}
+.readmore a{
+    background:#fff;
+    border:1px solid #9b999a;
+    padding:4px 8px;
+    text-decoration:none;
+    color:#333;
+}
+.sidebar{
+    background-color: #fff6e5;
+    float:right;
+    margin-top:15px;
+    padding:5px;
+    width:350px;
+}
+.samesidebar h2{
+    background:#F0B54D;
+    color:#fff;
+    padding:10px;
+    margin-bottom:20px;	
+}
+.footersection{
+    width:100%;
+    background:#B8860B;     
+    padding:30px 0;          
+    text-align:center;
+    margin-top:30px;
+    clear:both;
+}
+
+.footersection h2{
+    margin:0;
+    font-size:24px;          
+    color:#fff;
+    background:none;         
+    padding:0;
+}
+
+
